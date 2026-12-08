@@ -1,0 +1,8 @@
+{
+  "endpoint": "/repos/icMako/mak-n-toss/contents/index.html",
+  "page": null,
+  "perPage": null,
+  "repo": "icMako/mak-n-toss",
+  "task": "Get index.html metadata and blob SHA",
+  "userQuery": "Get the current index.html blob SHA for icMako/mak-n-toss"
+}
