@@ -1,4 +1,0 @@
-- name: Deploy Jekyll Site
-  # You may pin to the exact commit or the version.
-  # uses: sujaykundu777/jekyll-deploy-action@b9db3c672fc00174e79f5d282cf7e5ac40474e04
-  uses: sujaykundu777/jekyll-deploy-action@1.0.5
